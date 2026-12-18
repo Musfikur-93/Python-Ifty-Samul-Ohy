@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "title": "Pother Panchali",
+      "author": "Bibhutibhushan Bandyopadhyay",
+      "copies": 1
+    },
+    {
+      "title": "Himu",
+      "author": "Humayun Ahmed",
+      "copies": 1
+    },
+    {
+      "title": "Feluda Somogro",
+      "author": "Satyajit Ray",
+      "copies": 1
+    }
+  ],
+  "members": [
+    {
+      "name": "Karim",
+      "type": "member",
+      "borrowed": []
+    },
+    {
+      "name": "Nila",
+      "type": "student",
+      "borrowed": [
+        "Pother Panchali"
+      ]
+    }
+  ],
+  "total_fine": 70.0
+}
